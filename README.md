@@ -30,14 +30,14 @@ The app helps users calculate petrol expenses based on fuel type, fuel usage, an
 - 🔗 GitHub repository link integration
 
 📱 How to Use the App
-Open the application on your Android device or emulator
-Select your fuel type (RON95 / RON97 / Diesel)
-Enter fuel usage (liters)
-Enter price per liter
-Tick BUDI MADANI eligibility if applicable
-Click Calculate button
-View results in a structured table format
-Navigate to About page for app information
+- 📲 Open the application on your Android device or emulator
+- ⛽ Select your fuel type (RON95 / RON97 / Diesel)
+- 💰 Enter fuel usage (in liters)
+- 🛢️ Enter price per liter
+- 🎁 Tick BUDI MADANI eligibility if applicable
+- 🧮 Click the Calculate button
+- 📊 View results in a structured table format
+- 🔄 Navigate to the About page for app information
 
 ---
 ## 🧮 Calculation Logic
