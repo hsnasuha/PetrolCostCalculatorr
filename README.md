@@ -55,13 +55,24 @@ Final Payable = Total Cost − Rebate
 
 ## 📸 Screenshots
 
-| Home Screen | Result Screen | About Screen |
-|-------------|--------------|--------------|
-| <img width="483" height="798" alt="image" src="https://github.com/user-attachments/assets/8ef5ed05-47e0-4148-8e36-05c82236edc4" />
- | <img width="421" height="812" alt="image" src="https://github.com/user-attachments/assets/bae3a373-b033-4e36-9d43-8f53763ceef3" />
- | <img width="422" height="787" alt="image" src="https://github.com/user-attachments/assets/76118a27-6086-43ae-b87a-658944f4f4f4" />
- |
+### 🏠 Home Screen
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/8ef5ed05-47e0-4148-8e36-05c82236edc4" width="250"/>
+</p>
 
+---
+
+### 📊 Result Screen
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/bae3a373-b033-4e36-9d43-8f53763ceef3" width="250"/>
+</p>
+
+---
+
+### ℹ️ About Screen
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/76118a27-6086-43ae-b87a-658944f4f4f4" width="250"/>
+</p>
 ---
 
 ## 🚀 How to Run
