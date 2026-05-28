@@ -29,15 +29,24 @@ The app helps users calculate petrol expenses based on fuel type, fuel usage, an
 - 🔄 Navigation between Home and About page
 - 🔗 GitHub repository link integration
 
----
+📱 How to Use the App
+Open the application on your Android device or emulator
+Select your fuel type (RON95 / RON97 / Diesel)
+Enter fuel usage (liters)
+Enter price per liter
+Tick BUDI MADANI eligibility if applicable
+Click Calculate button
+View results in a structured table format
+Navigate to About page for app information
 
+---
 ## 🧮 Calculation Logic
 
-
-Total Cost = Fuel Usage × Price per Liter
-Rebate = Fuel Usage × RM1.99
-Final Payable = Total Cost − Rebate
-
+| Item | Formula |
+|------|--------|
+| 💰 Total Cost | Fuel Usage × Price per Liter |
+| 🎁 Rebate | Fuel Usage × RM1.99 |
+| 🧾 Final Payable | Total Cost − Rebate |
 
 ⚠️ If rebate exceeds total cost, final payable amount is set to RM0.00.
 
